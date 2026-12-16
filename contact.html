@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contact me — Ryan Taswim</title>
+  <meta name="description" content="Portfolio of Ryan Taswim, a graphic designer and digital marketer in Kuala Lumpur. Publishing, universities, health, and brand.">
+  <meta name="theme-color" content="#f3f0ea">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Contact me — Ryan Taswim">
+  <meta property="og:description" content="Portfolio of Ryan Taswim, a graphic designer and digital marketer in Kuala Lumpur. Publishing, universities, health, and brand.">
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <link rel="apple-touch-icon" href="assets/icon-180.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:ital,wght@0,400;0,500;0,600;1,400&amp;family=Outfit:wght@300;400;500&amp;display=swap">
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+  <div class="flex min-h-screen flex-col bg-paper text-ink">
+    <header class="border-b border-line">
+      <div class="mx-auto flex max-w-6xl flex-col gap-4 px-5 py-5 sm:flex-row sm:items-center sm:justify-between md:px-8">
+        <a href="index.html" class="font-serif text-2xl leading-none tracking-tight">Ryan Taswim</a>
+        <nav aria-label="Primary" class="flex flex-wrap gap-x-5 gap-y-2">
+          <a href="about.html" class="text-sm text-muted hover:text-ink">About me</a>
+          <a href="employment.html" class="text-sm text-muted hover:text-ink">Employment history</a>
+          <a href="index.html" class="text-sm text-muted hover:text-ink">Past works</a>
+          <a href="contact.html" aria-current="page" class="text-sm text-ink underline decoration-accent decoration-1 underline-offset-4">Contact me</a>
+        </nav>
+      </div>
+    </header>
+    <div class="flex-1">
+      <main class="mx-auto max-w-6xl px-5 py-10 md:px-8 md:py-14">
+        <h1 class="font-serif text-4xl leading-tight md:text-5xl">Contact me</h1>
+        <p class="mt-4 max-w-xl text-base leading-6">If a full-time seat is not open, I am glad to talk about contract, part-time, or remote work.</p>
+
+        <div class="mt-10 grid gap-12 md:grid-cols-2">
+          <dl class="space-y-6">
+            <div>
+              <dt class="text-sm text-muted">Email</dt>
+              <dd class="mt-1">
+                <a class="text-lg hover:text-accent" href="mailto:ryantaswim@gmail.com">ryantaswim@gmail.com</a>
+              </dd>
+            </div>
+            <div>
+              <dt class="text-sm text-muted">Phone</dt>
+              <dd class="mt-1">
+                <a class="text-lg hover:text-accent" href="tel:+60166184075">+6016-618 4075</a>
+              </dd>
+            </div>
+            <div>
+              <dt class="text-sm text-muted">LinkedIn</dt>
+              <dd class="mt-1">
+                <a class="text-lg hover:text-accent" href="https://www.linkedin.com/in/ryan-taswim-150248361" target="_blank" rel="noreferrer">linkedin.com/in/ryan-taswim-150248361</a>
+              </dd>
+            </div>
+            <div>
+              <dt class="text-sm text-muted">Based in</dt>
+              <dd class="mt-1 text-lg">Kuala Lumpur, Malaysia</dd>
+            </div>
+          </dl>
+
+          <form id="contact-form" data-to="ryantaswim@gmail.com" class="space-y-6">
+            <label class="block">
+              <span class="text-sm text-muted">Name</span>
+              <input name="name" required autocomplete="name" class="mt-2 w-full border-b border-line bg-transparent py-3 text-ink outline-none">
+            </label>
+            <label class="block">
+              <span class="text-sm text-muted">Email</span>
+              <input name="email" type="email" required autocomplete="email" class="mt-2 w-full border-b border-line bg-transparent py-3 text-ink outline-none">
+            </label>
+            <label class="block">
+              <span class="text-sm text-muted">Message</span>
+              <textarea name="message" required rows="5" class="mt-2 w-full resize-y border-b border-line bg-transparent py-3 text-ink outline-none"></textarea>
+            </label>
+            <button type="submit" class="bg-ink px-6 py-3 text-sm text-paper hover:bg-accent">Write to me</button>
+            <p id="sent-note" hidden class="text-sm leading-6 text-muted">Your email app should open with the note ready to send. If it does not, write directly to ryantaswim@gmail.com.</p>
+          </form>
+        </div>
+      </main>
+    </div>
+    <footer class="mt-8 border-t border-line">
+      <div class="mx-auto flex max-w-6xl flex-wrap items-baseline justify-between gap-3 px-5 py-6 text-sm text-muted md:px-8">
+        <p>Ryan Taswim<span class="px-2 text-line">/</span>Kuala Lumpur, Malaysia</p>
+        <a class="hover:text-ink" href="mailto:ryantaswim@gmail.com">ryantaswim@gmail.com</a>
+      </div>
+    </footer>
+  </div>
+  <script src="assets/contact.js" defer></script>
+</body>
+</html>
