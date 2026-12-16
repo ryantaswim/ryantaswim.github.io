@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8" />
+<style>
+  html, body { margin: 0; background: #bdb8ae; }
+  .row { display: flex; gap: 24px; align-items: end; padding: 24px; }
+  img { display: block; background: #f3f0ea; }
+  .s16 { width: 16px; height: 16px; image-rendering: pixelated; }
+  .s32 { width: 32px; height: 32px; image-rendering: pixelated; }
+  .s180 { width: 180px; height: 180px; }
+  .dark { background: #222; padding: 12px; }
+</style>
+</head>
+<body>
+  <div class="row">
+    <img class="s16" src="favicon.svg" />
+    <img class="s32" src="favicon.svg" />
+    <img class="s180" src="favicon.svg" />
+    <div class="dark"><img class="s180" src="favicon.svg" /></div>
+  </div>
+</body>
+</html>
